@@ -13,10 +13,18 @@ aliases:
 ### *Key NPCs*
 
 %% DATAVIEW_PUBLISHER: start
-```dataview
-list from ""
-where contains(file.outlinks, [[People MOC#*Key NPCs*]])
-sort file.name asc
+```base
+filters:
+  and:
+    - 'file.links.filter(value.toString().contains("People MOC#Key NPCs")).length > 0'
+views:
+  - type: list
+    name: Key NPCs
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 %%
 
@@ -34,10 +42,18 @@ sort file.name asc
 ### *Incidental NPCs*
 
 %% DATAVIEW_PUBLISHER: start
-```dataview
-list from ""
-where contains(file.outlinks, [[People MOC#*Incidental NPCs*]])
-sort file.name asc
+```base
+filters:
+  and:
+    - 'file.links.filter(value.toString().contains("People MOC#Incidental NPCs")).length > 0'
+views:
+  - type: list
+    name: Incidental NPCs
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 %%
 
@@ -50,10 +66,18 @@ sort file.name asc
 ### *Legendary NPCs*
 
 %% DATAVIEW_PUBLISHER: start
-```dataview
-list from ""
-where contains(file.outlinks, [[People MOC#*Legendary NPCs*]])
-sort file.name asc
+```base
+filters:
+  and:
+    - 'file.links.filter(value.toString().contains("People MOC#Legendary NPCs")).length > 0'
+views:
+  - type: list
+    name: Legendary NPCs
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 %%
 
@@ -69,10 +93,18 @@ sort file.name asc
 ### *Deities*
 
 %% DATAVIEW_PUBLISHER: start
-```dataview
-list from ""
-where contains(file.outlinks, [[People MOC#*Deities*]])
-sort file.name asc
+```base
+filters:
+  and:
+    - 'file.links.filter(value.toString().contains("People MOC#Deities")).length > 0'
+views:
+  - type: list
+    name: Deities
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 %%
 
@@ -101,10 +133,18 @@ sort file.name asc
 
 
 %% DATAVIEW_PUBLISHER: start
-```dataview
-list from ""
-where contains(file.outlinks, [[People MOC#*Playable Species*]])
-sort file.name asc
+```base
+filters:
+  and:
+    - 'file.links.filter(value.toString().contains("People MOC#Playable Species")).length > 0'
+views:
+  - type: list
+    name: Playable Species
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 %%
 
@@ -119,10 +159,18 @@ sort file.name asc
 
 
 %% DATAVIEW_PUBLISHER: start
-```dataview
-list from ""
-where contains(file.outlinks, [[People MOC#*Non-Playable Species*]])
-sort file.name asc
+```base
+filters:
+  and:
+    - 'file.links.filter(value.toString().contains("People MOC#Non-Playable Species")).length > 0'
+views:
+  - type: list
+    name: Non-Playable Species
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
 ```
 %%
 
